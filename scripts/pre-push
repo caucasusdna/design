@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
-# Called by the global pre-push hook.
+# Called by the global pre-push hook: the same checks as CI.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+npm run check
 npm test
+npx prettier@3.9.10 --check .
