@@ -1,0 +1,60 @@
+/*
+ * Shared design tokens of the Circassian DNA Project sites: circassiandna.com (blog) and
+ * caucasusdna.com (results, analytics, archaeology). Only what both sites must agree on lives
+ * here: the brand palette, the haplogroup colours, the logo colours, the fonts and the gutter.
+ * Each site adds its own layer on top (backgrounds, panels, text and accent roles, reading size).
+ *
+ * Theme convention, the same on both sites: dark is the default; light applies with
+ * <html data-theme="light">, or with the system light scheme unless data-theme="dark" is set.
+ * Brand palette from the owner (2026-11-15).
+ */
+:root {
+	/* brand palette (raw colours; sites give them roles) */
+	--night: #0a2022;
+	--pine: #032d2c;
+	--spruce: #164444;
+	--teal: #3f8784;
+	--teal-deep: #2e6969;
+	--mist: #dfe8e7;
+	--haze: #bfd1d5;
+	--sage: #a6bbbb;
+	--sand: #dbd2c3;
+	/* logo (the owner's mask PNGs are tinted with these; never redraw the logo) */
+	--logo-ink: var(--mist);
+	--logo-dna: var(--teal);
+	/* haplogroup colours by major group; X is any other group. Identical on both sites. */
+	--c-E: #e09a78;
+	--c-G: #c7b377;
+	--c-I: #8aaae0;
+	--c-J: #d49ac4;
+	--c-R: #9cc686;
+	--c-X: var(--sage);
+	/* fonts: all three cover Cyrillic and Turkish */
+	--sans: 'Onest Variable', 'Onest', system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--serif: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, 'Times New Roman', serif;
+	--mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
+	/* side gutter at phone width */
+	--gut: 16px;
+}
+:root[data-theme='light'] {
+	--logo-ink: var(--spruce);
+	--logo-dna: var(--teal-deep);
+	--c-E: #a4502a;
+	--c-G: #745c0f;
+	--c-I: #3a5fa6;
+	--c-J: #8b447a;
+	--c-R: #456f2f;
+	--c-X: #3f5f5f;
+}
+@media (prefers-color-scheme: light) {
+	:root:not([data-theme='dark']) {
+		--logo-ink: var(--spruce);
+		--logo-dna: var(--teal-deep);
+		--c-E: #a4502a;
+		--c-G: #745c0f;
+		--c-I: #3a5fa6;
+		--c-J: #8b447a;
+		--c-R: #456f2f;
+		--c-X: #3f5f5f;
+	}
+}

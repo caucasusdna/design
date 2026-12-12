@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Called by the global pre-push hook.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+npm test

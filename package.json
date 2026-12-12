@@ -1,0 +1,19 @@
+{
+	"name": "@caucasusdna/design",
+	"version": "0.1.0",
+	"description": "Shared design tokens of circassiandna.com and caucasusdna.com.",
+	"license": "UNLICENSED",
+	"type": "module",
+	"exports": {
+		"./tokens.css": "./tokens.css"
+	},
+	"files": [
+		"tokens.css"
+	],
+	"engines": {
+		"node": ">=25"
+	},
+	"scripts": {
+		"test": "node --test tests/*.test.mjs"
+	}
+}
