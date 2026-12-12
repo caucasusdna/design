@@ -1,7 +1,8 @@
 /*
- * Shared design tokens of the Circassian DNA Project sites: circassiandna.com (blog) and
- * caucasusdna.com (results, analytics, archaeology). Only what both sites must agree on lives
- * here: the brand palette, the haplogroup colours, the logo colours, the fonts and the gutter.
+ * Shared design tokens of two separate websites with one look: circassiandna.com (about Circassians:
+ * blog posts and scientific discussions) and caucasusdna.com (families, DNA results, maps, archaeology).
+ * Only what both sites must agree on lives here: the brand palette, the haplogroup colours, the logo
+ * colours, the fonts and the gutter.
  * Each site adds its own layer on top (backgrounds, panels, text and accent roles, reading size).
  *
  * Theme convention, the same on both sites: dark is the default; light applies with

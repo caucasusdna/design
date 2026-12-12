@@ -1,11 +1,11 @@
 # @caucasusdna/design
 
-Shared design tokens of the Circassian DNA Project sites:
+Shared design tokens of two separate websites that share one look:
 
-- circassiandna.com, the blog ([caucasusdna/circassiandna](https://github.com/caucasusdna/circassiandna));
-- caucasusdna.com, the results, analytics and archaeology site ([caucasusdna/caucasusdna](https://github.com/caucasusdna/caucasusdna)).
+- circassiandna.com, about Circassians: blog posts and discussions of scientific topics ([caucasusdna/circassiandna](https://github.com/caucasusdna/circassiandna));
+- caucasusdna.com: families with their DNA results, histograms, maps and genealogy, and archaeological sites ([caucasusdna/caucasusdna](https://github.com/caucasusdna/caucasusdna), [families](https://github.com/caucasusdna/families), [archaeology](https://github.com/caucasusdna/archaeology)).
 
-The two sites share one design family and differ in layout: the blog is for reading, the data site for exploring. Only what both must agree on lives here.
+The two sites share one design family and differ in layout: circassiandna.com is for reading, caucasusdna.com for exploring. Only what both must agree on lives here.
 
 ## What is shared and what is not
 
@@ -19,7 +19,7 @@ The two sites share one design family and differ in layout: the blog is for read
 
 Rules:
 
-- **Haplogroup colours are identical on both sites.** A reader sees G in the same colour on a blog post and on an analytics map. Change them here only.
+- **Haplogroup colours are identical on both sites.** A reader sees G in the same colour in a circassiandna.com post and on a caucasusdna.com map. Change them here only.
 - **Text keeps 4.5:1 contrast.** `npm test` checks the haplogroup and logo colours on the reference backgrounds. Each site checks its own panels too.
 - **The theme convention is the same on both sites.** Dark is the default. Light applies with `<html data-theme="light">`, or with the system light scheme unless `data-theme="dark"` is set.
 - **Fonts are self-hosted by each site** (Fontsource packages), never loaded from Google Fonts.
